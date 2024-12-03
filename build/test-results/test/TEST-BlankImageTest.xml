@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="BlankImageTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2024-12-03T15:16:02" hostname="DESKTOP-S13BO7A" time="0.059">
+<testsuite name="BlankImageTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2024-12-03T15:35:34" hostname="DESKTOP-S13BO7A" time="0.055">
   <properties/>
-  <testcase name="testBlankImageGetPixelColor()" classname="BlankImageTest" time="0.055"/>
+  <testcase name="testBlankImageGetPixelColor()" classname="BlankImageTest" time="0.052"/>
   <testcase name="testBlankImageGetHeight()" classname="BlankImageTest" time="0.002"/>
-  <testcase name="testBlankImageGetWidth()" classname="BlankImageTest" time="0.001"/>
+  <testcase name="testBlankImageGetWidth()" classname="BlankImageTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
