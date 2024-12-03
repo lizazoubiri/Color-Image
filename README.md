@@ -11,4 +11,4 @@ On va considérer quatre manières de représenter une image en couleur et donc 
 
 ## Membres du projet
 
-- LIZA
+- LIZA ZOUBIRI 
