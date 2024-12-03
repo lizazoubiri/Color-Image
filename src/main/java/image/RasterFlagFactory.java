@@ -32,6 +32,9 @@ public class RasterFlagFactory implements ImageFactory {
         switch (rasterImageType){
             case PALETTE:
                 return new PaletteRasterImage(colors);
+            case SPARSE:
+                return new SparseRasterImage(colors);
+
             default:
                 throw new NotSupportedException(rasterImageType + " is not supported");
         }
