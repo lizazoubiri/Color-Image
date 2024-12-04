@@ -19,12 +19,7 @@ public class Display implements Initializable {
 
     @Override
     public void initialize(URL location, ResourceBundle resources) {
-        ImageFactory imageFactory = new BlankImageFactory();
-        imageFactory = new RasterUniformImageFactory(200,
-                200, Color.RED, RasterImageType.PALETTE);
-        imageFactory = new RasterFlagFactory(900, 600,
-                Color.BLUE, Color.WHITE, Color.RED, RasterImageType.SPARSE);
-
+        ImageFactory imageFactory = new LogoLISFactory();
         this.image = imageFactory.makeImage();
 
         render();
